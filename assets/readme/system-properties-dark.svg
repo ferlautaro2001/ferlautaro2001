@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="456" viewBox="0 0 1200 456" role="img" aria-labelledby="sp-title sp-desc">
+  <title id="sp-title">System Properties — Lautaro Fernandez (sysdm.cpl)</title>
+  <desc id="sp-desc">Windows XP System Properties dialog summarizing Lautaro Fernandez: UTN TUP, Oracle Agentic AI Certified Foundations Associate (333531135AAI26OFA), CAT Technologies Tier 2 Specialist with 95% SLA and 20% MTTR reduction, and English C2 EF SET 87/100.</desc>
+  <defs>
+    
+    <linearGradient id="lunaBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b6ef2"/>
+      <stop offset="18%" stop-color="#7cb1ff" stop-opacity="0.85"/>
+      <stop offset="32%" stop-color="#1b52d4"/>
+      <stop offset="100%" stop-color="#0a33a8"/>
+    </linearGradient>
+    <linearGradient id="lunaBarClean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b6ef2"/>
+      <stop offset="55%" stop-color="#1b52d4"/>
+      <stop offset="100%" stop-color="#0a33a8"/>
+    </linearGradient>
+    <linearGradient id="ctrlBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d96ff"/>
+      <stop offset="100%" stop-color="#1146cc"/>
+    </linearGradient>
+    <linearGradient id="ctrlRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ec634c"/>
+      <stop offset="100%" stop-color="#a62413"/>
+    </linearGradient>
+    <linearGradient id="folderGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe98f"/>
+      <stop offset="100%" stop-color="#f0b323"/>
+    </linearGradient>
+    <linearGradient id="startGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#61d154"/>
+      <stop offset="45%" stop-color="#3a9a35"/>
+      <stop offset="100%" stop-color="#246e20"/>
+    </linearGradient>
+    <linearGradient id="taskbarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e89f5"/>
+      <stop offset="14%" stop-color="#2258d4"/>
+      <stop offset="100%" stop-color="#0b2e8a"/>
+    </linearGradient>
+    <linearGradient id="trayGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1272cf"/>
+      <stop offset="100%" stop-color="#0a4c9e"/>
+    </linearGradient>
+    <linearGradient id="xpBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24324d"/>
+      <stop offset="100%" stop-color="#172236"/>
+    </linearGradient>
+    <linearGradient id="crtScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2e73"/>
+      <stop offset="55%" stop-color="#1952bd"/>
+      <stop offset="100%" stop-color="#071e4a"/>
+    </linearGradient>
+    <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f3f5c"/>
+      <stop offset="100%" stop-color="#1b2538"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer XP Dialog -->
+  <rect x="2" y="2" width="1196" height="452" rx="10" fill="#121927" stroke="#0a33a8" stroke-width="2.5"/>
+  <!-- Titlebar -->
+  <path d="M3 10 Q3 3 10 3 H1190 Q1197 3 1197 10 V38 H3 Z" fill="url(#lunaBarClean)"/>
+  <rect x="4" y="4" width="1192" height="7" rx="3" fill="#7cb1ff" opacity="0.32"/>
+  
+    <g transform="translate(16, 10) scale(0.92)">
+      <rect x="0" y="0" width="9" height="9" rx="1.8" fill="#f8b330"/>
+      <rect x="11" y="0" width="9" height="9" rx="1.8" fill="#5ea0ff"/>
+      <rect x="0" y="11" width="9" height="9" rx="1.8" fill="#49c941"/>
+      <rect x="11" y="11" width="9" height="9" rx="1.8" fill="#ef6b54"/>
+    </g>
+  <text x="44" y="26" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#ffffff">System Properties  —  sysdm.cpl</text>
+  <text x="1088" y="26" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#d8e7ff">ferlautaro2001</text>
+  
+    <g transform="translate(1106, 9)">
+      <rect x="0" y="0" width="24" height="22" rx="3" fill="url(#ctrlBlue)" stroke="#e6f0ff" stroke-opacity="0.7" stroke-width="1"/>
+      <rect x="6" y="14" width="10" height="2.4" rx="0.5" fill="#ffffff"/>
+      <rect x="28" y="0" width="24" height="22" rx="3" fill="url(#ctrlBlue)" stroke="#e6f0ff" stroke-opacity="0.7" stroke-width="1"/>
+      <rect x="34" y="5" width="12" height="11" rx="1" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+      <line x1="34" y1="7" x2="46" y2="7" stroke="#ffffff" stroke-width="2.4"/>
+      <rect x="56" y="0" width="24" height="22" rx="3" fill="url(#ctrlRed)" stroke="#ffe6e0" stroke-opacity="0.75" stroke-width="1"/>
+      <path d="M63 6 L73 16 M73 6 L63 16" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+
+  <!-- Tabs Bar -->
+  <path d="M28 82 V52 Q28 46 34 46 H134 Q140 46 140 52 V82" fill="#182235" stroke="#304773" stroke-width="1.5"/><rect x="29" y="46" width="110" height="4" rx="2" fill="#f8b330"/><text x="84.0" y="70" text-anchor="middle" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">General</text><path d="M146 80 V56 Q146 50 152 50 H268 Q274 50 274 56 V80" fill="#0f1726" stroke="#304773" stroke-width="1.2"/><text x="210.0" y="71" text-anchor="middle" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="15" fill="#93a6c8">Experience</text><path d="M280 80 V56 Q280 50 286 50 H386 Q392 50 392 56 V80" fill="#0f1726" stroke="#304773" stroke-width="1.2"/><text x="336.0" y="71" text-anchor="middle" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="15" fill="#93a6c8">AI Agents</text><path d="M398 80 V56 Q398 50 404 50 H504 Q510 50 510 56 V80" fill="#0f1726" stroke="#304773" stroke-width="1.2"/><text x="454.0" y="71" text-anchor="middle" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="15" fill="#93a6c8">Certs</text><path d="M516 80 V56 Q516 50 522 50 H622 Q628 50 628 56 V80" fill="#0f1726" stroke="#304773" stroke-width="1.2"/><text x="572.0" y="71" text-anchor="middle" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="15" fill="#93a6c8">Stack</text>
+  <!-- Active Tab Sheet Panel -->
+  <rect x="28" y="80" width="1144" height="328" rx="4" fill="#182235" stroke="#304773" stroke-width="1.5"/>
+  <!-- Cover bottom border seam under active tab -->
+  <rect x="29" y="78" width="110" height="5" fill="#182235"/>
+
+  <!-- Left Hardware Emblem (Classic Monitor + Spec Badges) -->
+  <g transform="translate(68, 108)">
+    <!-- Monitor stand -->
+    <path d="M108 176 H172 L188 196 H92 Z" fill="url(#bezel)" stroke="#304773" stroke-width="1.5"/>
+    <rect x="122" y="160" width="36" height="18" fill="url(#bezel)" stroke="#304773" stroke-width="1.5"/>
+    <!-- Monitor chassis -->
+    <rect x="26" y="0" width="228" height="162" rx="12" fill="url(#bezel)" stroke="#304773" stroke-width="2"/>
+    <!-- Screen -->
+    <rect x="42" y="16" width="196" height="122" rx="6" fill="url(#crtScreen)" stroke="#061433" stroke-width="2"/>
+    <!-- Hills inside mini screen -->
+    <path d="M42 108 C92 78, 152 106, 238 88 V138 H42 Z" fill="#2d8628" opacity="0.9"/>
+    <path d="M42 120 C110 104, 170 124, 238 112 V138 H42 Z" fill="#1e5e1b"/>
+    <!-- Mini OS mark + glowing dot inside monitor -->
+    
+    <g transform="translate(120, 34) scale(1.95)">
+      <rect x="0" y="0" width="9" height="9" rx="1.8" fill="#f8b330"/>
+      <rect x="11" y="0" width="9" height="9" rx="1.8" fill="#5ea0ff"/>
+      <rect x="0" y="11" width="9" height="9" rx="1.8" fill="#49c941"/>
+      <rect x="11" y="11" width="9" height="9" rx="1.8" fill="#ef6b54"/>
+    </g>
+    <text x="140" y="96" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" fill="#ffffff">LAUTARO.OS</text>
+    <!-- Power LED -->
+    <circle cx="222" cy="150" r="4" fill="#49c941">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- System Identity Label -->
+    <text x="140" y="228" text-anchor="middle" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="22" font-weight="800" fill="#f1f5ff">LAUTARO.OS</text>
+    <text x="140" y="250" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#93a6c8">Architecture · Build 2026</text>
+
+    <!-- Mini Badge Pills -->
+    <rect x="16" y="264" width="76" height="24" rx="4" fill="#172d56" stroke="#5ea0ff" stroke-width="1"/>
+    <text x="54" y="281" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="700" fill="#5ea0ff">UTN</text>
+    <rect x="102" y="264" width="76" height="24" rx="4" fill="#33260b" stroke="#f8b330" stroke-width="1"/>
+    <text x="140" y="281" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="700" fill="#f8b330">ORACLE</text>
+    <rect x="188" y="264" width="76" height="24" rx="4" fill="#122e18" stroke="#49c941" stroke-width="1"/>
+    <text x="226" y="281" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="700" fill="#49c941">C2 · 87</text>
+  </g>
+
+  <!-- Subtle vertical divider -->
+  <line x1="382" y1="108" x2="382" y2="388" stroke="#243659" stroke-width="1.5"/>
+
+  <!-- Section Heading inside panel -->
+  <text x="412" y="118" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="800" fill="#5ea0ff">System Specifications &amp; Verified Credentials</text>
+  <line x1="412" y1="127" x2="1136" y2="127" stroke="#243659" stroke-width="1.5"/>
+
+  <!-- Spec Rows -->
+  <text x="412" y="148" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">System:</text><text x="556" y="148" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" font-weight="700" fill="#f1f5ff">Lautaro.OS v2026.12 — Luna Edition</text><text x="412" y="175" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Registered to:</text><text x="556" y="175" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="500" fill="#f1f5ff">Lautaro Fernandez · Buenos Aires, AR</text><text x="412" y="202" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Academic core:</text><text x="556" y="202" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#5ea0ff">UTN FRA · TUP (2025 – Oct 2027)</text><text x="412" y="229" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Prior studies:</text><text x="556" y="229" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="500" fill="#d6e0f5">Coderhouse (DS &amp; FE) · UNLP · UNLa</text><text x="412" y="256" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Oracle AI Cert:</text><text x="556" y="256" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#f8b330">Agentic AI Foundations (Nov 2026)</text><text x="412" y="283" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Credential ID:</text><text x="556" y="283" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" font-weight="500" fill="#93a6c8">333531135AAI26OFA (MCP · LCEL · RAG)</text><text x="412" y="310" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Production ops:</text><text x="556" y="310" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#49c941">CAT Tech · Tier 2 · 95% SLA · −20% MTTR</text><text x="412" y="337" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Earlier ops:</text><text x="556" y="337" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="500" fill="#d6e0f5">Magna Store Sup. · Cabaña Antonativa</text><text x="412" y="364" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Languages:</text><text x="556" y="364" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#f1f5ff">ES Native · EN C2 (EF SET 87/100)</text><text x="412" y="391" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#93a6c8">Runtime fuel:</text><text x="556" y="391" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="500" fill="#93a6c8">Mate amargo @ 80°C · TypeScript-first</text>
+
+  <!-- Bottom Classic Dialog Buttons -->
+  <g transform="translate(812, 416)" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+    <rect x="0" y="0" width="110" height="30" rx="4" fill="url(#xpBtn)" stroke="#1b52d4" stroke-width="1.8"/>
+    <text x="55" y="20" fill="#f1f5ff">OK</text>
+    <rect x="124" y="0" width="110" height="30" rx="4" fill="url(#xpBtn)" stroke="#4a6ca8" stroke-width="1.2"/>
+    <text x="179" y="20" fill="#d6e0f5">Cancel</text>
+    <rect x="248" y="0" width="110" height="30" rx="4" fill="url(#xpBtn)" stroke="#f8b330" stroke-width="1.5"/>
+    <text x="303" y="20" fill="#f1f5ff">Hire Me</text>
+  </g>
+</svg>

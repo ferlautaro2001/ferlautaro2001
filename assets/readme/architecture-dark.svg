@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Full-Stack &amp; Agentic AI Architecture Pipeline</title>
+  <desc id="arch-desc">Four-stage engineering architecture showing Client and UX (Angular, Ionic, Capacitor), API and Core (Node.js, NestJS, Express 5), Agentic AI (LangChain LCEL, MCP JSON-RPC 2.0, OpenAI SDK, RAG, Guardrails), and Data and Cloud (PostgreSQL, MySQL, Oracle AI Vector Search, Supabase, Firebase, OCI, GCP), backed by Playwright LLM self-healing QA, Docker, GitHub Actions, and ITSM/RCA telemetry.</desc>
+  <defs>
+    
+    <linearGradient id="lunaBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b6ef2"/>
+      <stop offset="18%" stop-color="#7cb1ff" stop-opacity="0.85"/>
+      <stop offset="32%" stop-color="#1b52d4"/>
+      <stop offset="100%" stop-color="#0a33a8"/>
+    </linearGradient>
+    <linearGradient id="lunaBarClean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b6ef2"/>
+      <stop offset="55%" stop-color="#1b52d4"/>
+      <stop offset="100%" stop-color="#0a33a8"/>
+    </linearGradient>
+    <linearGradient id="ctrlBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5d96ff"/>
+      <stop offset="100%" stop-color="#1146cc"/>
+    </linearGradient>
+    <linearGradient id="ctrlRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ec634c"/>
+      <stop offset="100%" stop-color="#a62413"/>
+    </linearGradient>
+    <linearGradient id="folderGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe98f"/>
+      <stop offset="100%" stop-color="#f0b323"/>
+    </linearGradient>
+    <linearGradient id="startGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#61d154"/>
+      <stop offset="45%" stop-color="#3a9a35"/>
+      <stop offset="100%" stop-color="#246e20"/>
+    </linearGradient>
+    <linearGradient id="taskbarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e89f5"/>
+      <stop offset="14%" stop-color="#2258d4"/>
+      <stop offset="100%" stop-color="#0b2e8a"/>
+    </linearGradient>
+    <linearGradient id="trayGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1272cf"/>
+      <stop offset="100%" stop-color="#0a4c9e"/>
+    </linearGradient>
+    <linearGradient id="xpBtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#24324d"/>
+      <stop offset="100%" stop-color="#172236"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="1196" height="388" rx="10" fill="#121927" stroke="#0a33a8" stroke-width="2.5"/>
+  <!-- Titlebar -->
+  <path d="M3 10 Q3 3 10 3 H1190 Q1197 3 1197 10 V38 H3 Z" fill="url(#lunaBarClean)"/>
+  <rect x="4" y="4" width="1192" height="7" rx="3" fill="#7cb1ff" opacity="0.32"/>
+  
+    <g transform="translate(16, 10) scale(0.92)">
+      <rect x="0" y="0" width="9" height="9" rx="1.8" fill="#f8b330"/>
+      <rect x="11" y="0" width="9" height="9" rx="1.8" fill="#5ea0ff"/>
+      <rect x="0" y="11" width="9" height="9" rx="1.8" fill="#49c941"/>
+      <rect x="11" y="11" width="9" height="9" rx="1.8" fill="#ef6b54"/>
+    </g>
+  <text x="44" y="26" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#ffffff">netdiag.exe  —  Full-Stack &amp; Agentic AI Pipeline</text>
+  <text x="1088" y="26" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#d8e7ff">MCP · JSON-RPC 2.0</text>
+  
+    <g transform="translate(1106, 9)">
+      <rect x="0" y="0" width="24" height="22" rx="3" fill="url(#ctrlBlue)" stroke="#e6f0ff" stroke-opacity="0.7" stroke-width="1"/>
+      <rect x="6" y="14" width="10" height="2.4" rx="0.5" fill="#ffffff"/>
+      <rect x="28" y="0" width="24" height="22" rx="3" fill="url(#ctrlBlue)" stroke="#e6f0ff" stroke-opacity="0.7" stroke-width="1"/>
+      <rect x="34" y="5" width="12" height="11" rx="1" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+      <line x1="34" y1="7" x2="46" y2="7" stroke="#ffffff" stroke-width="2.4"/>
+      <rect x="56" y="0" width="24" height="22" rx="3" fill="url(#ctrlRed)" stroke="#ffe6e0" stroke-opacity="0.75" stroke-width="1"/>
+      <path d="M63 6 L73 16 M73 6 L63 16" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+
+  <!-- Subtle top sublabel -->
+  <text x="36" y="66" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" fill="#93a6c8">END-TO-END SYSTEM FLOW  //  STRONG TYPING  ·  DECOUPLED SERVICES  ·  SAFE LLM ORCHESTRATION</text>
+
+  <!-- Vertical bus connectors to Ops bar -->
+  <g stroke="#304773" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="168" y1="284" x2="168" y2="312"/>
+    <line x1="456" y1="284" x2="456" y2="312"/>
+    <line x1="744" y1="284" x2="744" y2="312"/>
+    <line x1="1032" y1="284" x2="1032" y2="312"/>
+  </g>
+
+  <!-- Animated background pulse line along the cross-cutting bus -->
+  <line x1="168" y1="298" x2="1032" y2="298" stroke="#5ea0ff" stroke-width="2" stroke-opacity="0.35"/>
+  <line x1="168" y1="298" x2="1032" y2="298" stroke="#f8b330" stroke-width="2.5" stroke-dasharray="44 160">
+    <animate attributeName="stroke-dashoffset" values="204;0" dur="4.2s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- 4 Architecture Cards -->
+  
+      <g id="node-01">
+        <rect x="36" y="82" width="264" height="202" rx="8" fill="#182235" stroke="#1b52d4" stroke-width="1.6"/>
+        <path d="M37 90 Q37 83 44 83 H292 Q299 83 299 90 V128 H37 Z" fill="#172d56"/>
+        <line x1="37" y1="128" x2="299" y2="128" stroke="#1b52d4" stroke-opacity="0.45" stroke-width="1.2"/>
+        <text x="54" y="112" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" font-weight="700" fill="#1b52d4">01</text>
+        <text x="82" y="112" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="19" font-weight="800" fill="#f1f5ff">CLIENT &amp; UX</text>
+        <circle cx="60" cy="161" r="3.2" fill="#1b52d4"/><text x="72" y="166" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">Angular · RxJS</text><circle cx="60" cy="188" r="3.2" fill="#1b52d4"/><text x="72" y="193" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">Ionic · Capacitor</text><circle cx="60" cy="215" r="3.2" fill="#1b52d4"/><text x="72" y="220" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">PWA · HTML5 / CSS3</text><circle cx="60" cy="242" r="3.2" fill="#1b52d4"/><text x="72" y="247" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">Tailwind · UI Systems</text>
+        <rect x="52" y="254" width="232" height="22" rx="4" fill="#172d56"/>
+        <text x="168" y="269" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="700" fill="#1b52d4">REACTIVE WEB + MOBILE</text>
+      </g>
+      <g id="node-02">
+        <rect x="324" y="82" width="264" height="202" rx="8" fill="#182235" stroke="#38bdf8" stroke-width="1.6"/>
+        <path d="M325 90 Q325 83 332 83 H580 Q587 83 587 90 V128 H325 Z" fill="#0e293d"/>
+        <line x1="325" y1="128" x2="587" y2="128" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2"/>
+        <text x="342" y="112" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" font-weight="700" fill="#38bdf8">02</text>
+        <text x="370" y="112" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="19" font-weight="800" fill="#f1f5ff">API &amp; CORE</text>
+        <circle cx="348" cy="161" r="3.2" fill="#38bdf8"/><text x="360" y="166" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">Node.js · TypeScript</text><circle cx="348" cy="188" r="3.2" fill="#38bdf8"/><text x="360" y="193" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">NestJS · Express 5</text><circle cx="348" cy="215" r="3.2" fill="#38bdf8"/><text x="360" y="220" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">REST · ACID Tx</text><circle cx="348" cy="242" r="3.2" fill="#38bdf8"/><text x="360" y="247" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">EJS SSR · Auth</text>
+        <rect x="340" y="254" width="232" height="22" rx="4" fill="#0e293d"/>
+        <text x="456" y="269" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="700" fill="#38bdf8">DECOUPLED SERVICES</text>
+      </g>
+      <g id="node-03">
+        <rect x="612" y="82" width="264" height="202" rx="8" fill="#182235" stroke="#f8b330" stroke-width="2.5"/>
+        <path d="M613 90 Q613 83 620 83 H868 Q875 83 875 90 V128 H613 Z" fill="#33260b"/>
+        <line x1="613" y1="128" x2="875" y2="128" stroke="#f8b330" stroke-opacity="0.45" stroke-width="1.2"/>
+        <text x="630" y="112" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" font-weight="700" fill="#f8b330">03</text>
+        <text x="658" y="112" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="19" font-weight="800" fill="#f1f5ff">AGENTIC AI</text>
+        <circle cx="636" cy="161" r="3.2" fill="#f8b330"/><text x="648" y="166" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">LangChain (LCEL)</text><circle cx="636" cy="188" r="3.2" fill="#f8b330"/><text x="648" y="193" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">MCP · JSON-RPC 2.0</text><circle cx="636" cy="215" r="3.2" fill="#f8b330"/><text x="648" y="220" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">OpenAI Resp. / SDK</text><circle cx="636" cy="242" r="3.2" fill="#f8b330"/><text x="648" y="247" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">RAG · Guardrails</text>
+        <rect x="628" y="254" width="232" height="22" rx="4" fill="#33260b"/>
+        <text x="744" y="269" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="700" fill="#f8b330">ORACLE CERTIFIED</text>
+      </g>
+      <g id="node-04">
+        <rect x="900" y="82" width="264" height="202" rx="8" fill="#182235" stroke="#49c941" stroke-width="1.6"/>
+        <path d="M901 90 Q901 83 908 83 H1156 Q1163 83 1163 90 V128 H901 Z" fill="#122e18"/>
+        <line x1="901" y1="128" x2="1163" y2="128" stroke="#49c941" stroke-opacity="0.45" stroke-width="1.2"/>
+        <text x="918" y="112" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" font-weight="700" fill="#49c941">04</text>
+        <text x="946" y="112" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="19" font-weight="800" fill="#f1f5ff">DATA &amp; CLOUD</text>
+        <circle cx="924" cy="161" r="3.2" fill="#49c941"/><text x="936" y="166" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">PostgreSQL · MySQL</text><circle cx="924" cy="188" r="3.2" fill="#49c941"/><text x="936" y="193" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">Oracle Vector Search</text><circle cx="924" cy="215" r="3.2" fill="#49c941"/><text x="936" y="220" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">Supabase · Firebase</text><circle cx="924" cy="242" r="3.2" fill="#49c941"/><text x="936" y="247" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="18" font-weight="600" fill="#d6e0f5">OCI · GCP · SQLite</text>
+        <rect x="916" y="254" width="232" height="22" rx="4" fill="#122e18"/>
+        <text x="1032" y="269" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="700" fill="#49c941">PERSISTENCE &amp; INFRA</text>
+      </g>
+
+  <!-- Animated Inter-node Arrows -->
+  
+      <line x1="300" y1="183" x2="318" y2="183" stroke="#5ea0ff" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="314,176 325,183 314,190" fill="#5ea0ff"/>
+      <circle cx="302" cy="183" r="4" fill="#f8b330">
+        <animate attributeName="cx" values="302;318;302" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="588" y1="183" x2="606" y2="183" stroke="#5ea0ff" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="602,176 613,183 602,190" fill="#5ea0ff"/>
+      <circle cx="590" cy="183" r="4" fill="#f8b330">
+        <animate attributeName="cx" values="590;606;590" dur="2.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;0" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="876" y1="183" x2="894" y2="183" stroke="#5ea0ff" stroke-width="3" stroke-linecap="round"/>
+      <polygon points="890,176 901,183 890,190" fill="#5ea0ff"/>
+      <circle cx="878" cy="183" r="4" fill="#f8b330">
+        <animate attributeName="cx" values="878;894;878" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;0" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+
+  <!-- Cross-Cutting QA, CI/CD & Ops Bus -->
+  <g transform="translate(36, 312)">
+    <rect x="0" y="0" width="1128" height="58" rx="8" fill="#182235" stroke="#304773" stroke-width="1.6"/>
+    <rect x="14" y="13" width="176" height="32" rx="5" fill="#172d56" stroke="#5ea0ff" stroke-width="1"/>
+    <text x="102" y="34" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" fill="#5ea0ff">QA · CI/CD · OPS</text>
+
+    <text x="652" y="34" text-anchor="middle" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="17" font-weight="700" fill="#f1f5ff">Playwright + LLM Self-Healing   ·   Docker   ·   GitHub Actions   ·   ITSM / RCA / SLA   ·   <tspan fill="#49c941">Vitest · Linux</tspan></text>
+  </g>
+</svg>

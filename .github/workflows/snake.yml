@@ -1,9 +1,9 @@
-name: Generate snake animation
+name: Generate Luna Contribution Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # cada 12 horas
-  workflow_dispatch:       # permite correrlo a mano
+    - cron: "0 */12 * * *" # every 12 hours
+  workflow_dispatch:
   push:
     branches: [main]
 
@@ -15,13 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate snake SVGs
+      - name: Generate Luna-themed snake SVGs
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#245edb&color_dots=#ece9d8,#b6dcff,#5ea0ff,#3a9a35,#f8b330
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#f8b330&color_dots=#162033,#1e3a6e,#245edb,#3a9a35,#49c941
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
