@@ -1,92 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="106" viewBox="0 0 1200 106" role="img" aria-labelledby="tm-title tm-desc">
-  <title id="tm-title">Task Manager — Live GitHub Telemetry</title>
-  <desc id="tm-desc">Windows XP Task Manager style section header for live GitHub streaks, activity graph, and contribution snake.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="104" viewBox="0 0 1200 104" role="img" aria-labelledby="tm-title tm-desc">
+  <title id="tm-title">Task Manager — GitHub activity</title>
+  <desc id="tm-desc">Section header for contribution streaks, commit activity graph, and snake animation.</desc>
   <defs>
     
-    <linearGradient id="lunaBar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#357bf7"/>
-      <stop offset="18%" stop-color="#9ec4ff" stop-opacity="0.85"/>
-      <stop offset="32%" stop-color="#245edb"/>
-      <stop offset="100%" stop-color="#0831d9"/>
-    </linearGradient>
-    <linearGradient id="lunaBarClean" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#357bf7"/>
-      <stop offset="55%" stop-color="#245edb"/>
-      <stop offset="100%" stop-color="#0831d9"/>
-    </linearGradient>
-    <linearGradient id="ctrlBlue" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#5d96ff"/>
-      <stop offset="100%" stop-color="#1146cc"/>
-    </linearGradient>
-    <linearGradient id="ctrlRed" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ef6b54"/>
-      <stop offset="100%" stop-color="#b82d1a"/>
-    </linearGradient>
-    <linearGradient id="folderGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffe98f"/>
-      <stop offset="100%" stop-color="#f0b323"/>
-    </linearGradient>
-    <linearGradient id="startGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#61d154"/>
-      <stop offset="45%" stop-color="#3a9a35"/>
-      <stop offset="100%" stop-color="#246e20"/>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a64e0"/>
+      <stop offset="100%" stop-color="#1c4ec4"/>
     </linearGradient>
     <linearGradient id="taskbarGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#4e89f5"/>
-      <stop offset="14%" stop-color="#245edb"/>
-      <stop offset="100%" stop-color="#1140ad"/>
+      <stop offset="0%" stop-color="#245edb"/>
+      <stop offset="100%" stop-color="#1948b8"/>
     </linearGradient>
-    <linearGradient id="trayGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1285e6"/>
-      <stop offset="100%" stop-color="#0a62b8"/>
+    <linearGradient id="startGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#449940"/>
+      <stop offset="100%" stop-color="#2f732c"/>
     </linearGradient>
-    <linearGradient id="xpBtn" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#d9d5c8"/>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf9f5"/>
+      <stop offset="100%" stop-color="#e4e0d2"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="1196" height="102" rx="10" fill="#ece9d8" stroke="#0831d9" stroke-width="2.5"/>
-  <path d="M3 10 Q3 3 10 3 H1190 Q1197 3 1197 10 V38 H3 Z" fill="url(#lunaBarClean)"/>
-  <rect x="4" y="4" width="1192" height="7" rx="3" fill="#9ec4ff" opacity="0.3"/>
+  <rect x="0.5" y="0.5" width="1199" height="103" rx="12" fill="#ece9d8" stroke="#b8b3a2" stroke-width="1"/>
+  <path d="M1 11 Q1 1 11 1 H1189 Q1199 1 1199 11 V40 H1 Z" fill="url(#titleGrad)"/>
   
-    <g transform="translate(16, 10) scale(0.92)">
-      <rect x="0" y="0" width="9" height="9" rx="1.8" fill="#f8b330"/>
-      <rect x="11" y="0" width="9" height="9" rx="1.8" fill="#5ea0ff"/>
-      <rect x="0" y="11" width="9" height="9" rx="1.8" fill="#49c941"/>
-      <rect x="11" y="11" width="9" height="9" rx="1.8" fill="#ef6b54"/>
+    <g transform="translate(16, 11) scale(1.0)">
+      <rect x="0" y="0" width="8" height="8" rx="1.5" fill="#d9a441"/>
+      <rect x="10" y="0" width="8" height="8" rx="1.5" fill="#7aa6ff"/>
+      <rect x="0" y="10" width="8" height="8" rx="1.5" fill="#4cc38a"/>
+      <rect x="10" y="10" width="8" height="8" rx="1.5" fill="#d96b62"/>
     </g>
-  <text x="44" y="26" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="16" font-weight="700" fill="#ffffff">perfmon.msc  —  Live GitHub Telemetry &amp; Activity</text>
+  <text x="44" y="26" font-family="Tahoma, 'Segoe UI', Verdana, sans-serif" font-size="15" font-weight="500" fill="#ffffff">perfmon.msc — GitHub activity</text>
   
-    <g transform="translate(1106, 9)">
-      <rect x="0" y="0" width="24" height="22" rx="3" fill="url(#ctrlBlue)" stroke="#e6f0ff" stroke-opacity="0.7" stroke-width="1"/>
-      <rect x="6" y="14" width="10" height="2.4" rx="0.5" fill="#ffffff"/>
-      <rect x="28" y="0" width="24" height="22" rx="3" fill="url(#ctrlBlue)" stroke="#e6f0ff" stroke-opacity="0.7" stroke-width="1"/>
-      <rect x="34" y="5" width="12" height="11" rx="1" fill="none" stroke="#ffffff" stroke-width="1.8"/>
-      <line x1="34" y1="7" x2="46" y2="7" stroke="#ffffff" stroke-width="2.4"/>
-      <rect x="56" y="0" width="24" height="22" rx="3" fill="url(#ctrlRed)" stroke="#ffe6e0" stroke-opacity="0.75" stroke-width="1"/>
-      <path d="M63 6 L73 16 M73 6 L63 16" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    <g transform="translate(1102, 9)">
+      <rect x="0" y="0" width="24" height="22" rx="4" fill="#3c74e6" stroke="#84abf5" stroke-width="1"/>
+      <line x1="7" y1="15" x2="17" y2="15" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+      <rect x="28" y="0" width="24" height="22" rx="4" fill="#3c74e6" stroke="#84abf5" stroke-width="1"/>
+      <rect x="35" y="6" width="10" height="10" rx="1" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+      <line x1="35" y1="8" x2="45" y2="8" stroke="#ffffff" stroke-width="2"/>
+      <rect x="56" y="0" width="24" height="22" rx="4" fill="#c44d3f" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+      <path d="M64 7 L72 15 M72 7 L64 15" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
     </g>
 
-  <!-- Mini oscilloscope CPU sparkline -->
-  <rect x="24" y="50" width="136" height="42" rx="4" fill="#07120c" stroke="#aca899" stroke-width="1.5"/>
-  <g stroke="#1b4d2a" stroke-width="0.8">
-    <line x1="24" y1="64" x2="160" y2="64"/>
-    <line x1="24" y1="78" x2="160" y2="78"/>
-    <line x1="58" y1="50" x2="58" y2="92"/>
-    <line x1="92" y1="50" x2="92" y2="92"/>
-    <line x1="126" y1="50" x2="126" y2="92"/>
-  </g>
-  <polyline points="26,82 42,80 54,68 64,74 78,58 90,70 104,60 116,78 132,62 146,72 158,66" fill="none" stroke="#49c941" stroke-opacity="0.38" stroke-width="2.2" stroke-linejoin="round"/>
-  <polyline points="26,82 42,80 54,68 64,74 78,58 90,70 104,60 116,78 132,62 146,72 158,66" fill="none" stroke="#49c941" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="48 180">
-    <animate attributeName="stroke-dashoffset" values="228;0" dur="2.8s" repeatCount="indefinite"/>
-  </polyline>
+  <!-- Static muted chart icon well (single accent trace) -->
+  <rect x="24" y="52" width="128" height="36" rx="6" fill="#f5f3ea" stroke="#c9c5b4" stroke-width="1"/>
+  <line x1="24" y1="64" x2="152" y2="64" stroke="#d8d4c4" stroke-width="0.8"/>
+  <line x1="24" y1="76" x2="152" y2="76" stroke="#d8d4c4" stroke-width="0.8"/>
+  <polyline points="30,80 46,78 58,68 70,73 84,60 98,69 112,62 126,74 146,66" fill="none" stroke="#1846b5" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
 
-  <text x="184" y="70" font-family="Tahoma, 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif" font-size="22" font-weight="800" fill="#161b26">Real-Time Contributions &amp; Commit Pulse</text>
-  <text x="184" y="90" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#505b73">github.com/ferlautaro2001  ·  Active since May 2025  ·  Zero broken stats cards</text>
+  <text x="172" y="69" font-family="Tahoma, 'Segoe UI', Verdana, sans-serif" font-size="19" font-weight="500" fill="#171717">Contributions and commit activity</text>
+  <text x="172" y="88" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#666e7d">github.com/ferlautaro2001 · active since May 2025</text>
 
-  <rect x="964" y="54" width="210" height="34" rx="5" fill="#e3f5e2" stroke="#3a9a35" stroke-width="1.4"/>
-  <circle cx="984" cy="71" r="5" fill="#3a9a35">
-    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="998" y="76" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" font-weight="700" fill="#3a9a35">AUTO-SYNC · 12H</text>
+  <!-- Quiet borderless live dot + muted text (no green capsule!) -->
+  <circle cx="1016" cy="70" r="3.5" fill="#2b8a57"/>
+  <text x="1028" y="75" font-family="ui-monospace, 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#4b5565">Auto-sync every 12h</text>
 </svg>
